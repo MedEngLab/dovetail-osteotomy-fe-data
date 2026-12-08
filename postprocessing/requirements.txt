@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.12
+pyvista>=0.44
+vtk>=9.2
+matplotlib>=3.8
+ansys-mapdl-reader==0.56.0
+pillow>=10.0

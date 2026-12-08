@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the dataset and the article."
+title: "Dovetail osteotomy finite element study: geometry, mesh convergence data and post-processing code"
+type: dataset
+version: 1.0.0
+doi: 10.5281/zenodo.24841080
+date-released: 2026-12-08
+license: [MIT, CC-BY-4.0]
+authors:
+  - family-names: Kristensen
+    given-names: Andreas Møller
+    orcid: "https://orcid.org/0009-0006-5318-9822"
+    affiliation: "Department of Mechanical and Production Engineering, Aarhus University, Denmark"
+  - family-names: Nielsen
+    given-names: Christian Lind
+    orcid: "https://orcid.org/0000-0003-3495-661X"
+    affiliation: "Department of Orthopaedic Surgery, Aarhus University Hospital, Denmark"
+  - family-names: Cukovic
+    given-names: Sasa
+    orcid: "https://orcid.org/0000-0003-0525-2197"
+    affiliation: "Institute of Biomechanics, ETH Zurich, Switzerland"
+  - family-names: Baad-Hansen
+    given-names: Thomas
+    orcid: "https://orcid.org/0000-0003-4826-8412"
+    affiliation: "Department of Orthopaedic Surgery, Aarhus University Hospital, Denmark"
+  - family-names: Subburaj
+    given-names: Karupppasamy
+    orcid: "https://orcid.org/0000-0003-0723-2405"
+    affiliation: "Department of Mechanical and Production Engineering, Aarhus University, Denmark"
+    email: subburaj@mpe.au.dk
+keywords:
+  - finite element analysis
+  - intercalary allograft
+  - dovetail osteotomy
+  - femur
+  - bone sarcoma
+  - biomechanics
+preferred-citation:
+  type: article
+  title: "Interlocking dovetail osteotomies improve torsional mechanics across plate- and nail-stabilized intercalary allograft reconstructions: a finite element proof-of-concept study"
+  journal: "Medical Engineering & Physics"
+  status: submitted
+  authors:
+    - family-names: Kristensen
+      given-names: Andreas Møller
+    - family-names: Nielsen
+      given-names: Christian Lind
+    - family-names: Cukovic
+      given-names: Sasa
+    - family-names: Baad-Hansen
+      given-names: Thomas
+    - family-names: Subburaj
+      given-names: Karupppasamy

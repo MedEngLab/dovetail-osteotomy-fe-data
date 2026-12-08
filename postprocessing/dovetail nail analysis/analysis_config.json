@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "reconstruction_id": "dovetail_nail",
+  "name": "Dovetail Nail",
+  "implant_kind": "nail",
+  "osteotomy": "dovetail",
+  "engine": "configured_v13",
+  "mesh_sizes_mm": {
+    "A": 1.5,
+    "B": 0.75,
+    "C": 0.375,
+    "D": 0.1875
+  },
+  "hole_ids": [
+    2,
+    3
+  ],
+  "convergence_hole_id": 3,
+  "roi": {
+    "diameter_mm": 5.5,
+    "height_mm": 12.0
+  },
+  "host_plane_distance_mm": 120.0,
+  "pairing_max_gap_mm": 1.0,
+  "preload_time": 0.0,
+  "final_time": 2.0,
+  "load_cases": {
+    "torsion": {
+      "studies": "load_cases/torsion/studies",
+      "torque_Nm": 10.0,
+      "axial_force_N": 0.0
+    },
+    "compression": {
+      "studies": "load_cases/compression/studies",
+      "torque_Nm": 0.0,
+      "axial_force_N": -2000.0,
+      "mesh_sizes_mm": {
+        "A": 1.5,
+        "B": 0.75,
+        "C": 0.375,
+        "D": 0.188,
+        "E": 0.094
+      },
+      "convergence_hole_id": 3
+    }
+  },
+  "body_refs": null,
+  "interfaces": null,
+  "holes": null,
+  "case_units": {},
+  "reference_state": "initial_unloaded",
+  "sensitivity_diameters_mm": [
+    5.5,
+    6.0,
+    6.5,
+    7.0
+  ],
+  "supplementary_volume_convergence_height_mm": 8.0,
+  "notes": "Original ANSYS IDs and geometry are verified at preparation. Explicit mappings apply only to matching models."
+}

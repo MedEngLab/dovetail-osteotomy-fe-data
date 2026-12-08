@@ -1,0 +1,4 @@
+case,simulation_id,element_shape,element_order,body_sizing_main_parts,max_element_size,min_principal_stress_mpa,min_principal_stress_mpa_rel_change,max_principal_stress_mpa,max_principal_stress_mpa_rel_change,x_axis_deformation_femoral_head_mm,x_axis_deformation_femoral_head_mm_rel_change,y_axis_deformation_femoral_head_mm,y_axis_deformation_femoral_head_mm_rel_change,x_axis_deformation_greater_trochanter_mm,x_axis_deformation_greater_trochanter_mm_rel_change,y_axis_deformation_greater_trochanter_mm,y_axis_deformation_greater_trochanter_mm_rel_change
+1,1.1,Tetrahedral,Quadratic,Femur ,6,-3.1,NA,2.9,NA,0.06,NA,-0.23,NA,-0.28,NA,0.2,NA
+2,1.2,Tetrahedral,Quadratic,Femur ,3,-3.4,0.09677419354838704,3,0.03448275862068969,0.06,0,-0.23,0,-0.28,0,0.2,0
+3,1.3,Tetrahedral,Quadratic,Femur ,1.5,-3.3,-0.02941176470588238,3,0,0.06,0,-0.23,0,-0.28,0,0.2,0

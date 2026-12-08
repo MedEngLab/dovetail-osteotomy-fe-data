@@ -1,0 +1,46 @@
+{
+  "dpi": 300,
+  "pressure_max_MPa": 15.0,
+  "stress_max_MPa": 150.0,
+  "normal_abs_max_mm": 0.25,
+  "tangent_max_mm": 2.5,
+  "pressure_display_rule": "linear 0 to pooled positive corner-pressure 95th percentile rounded up; over-range colours marked",
+  "stress_display_rule": "linear MPa scale to pooled positive cell-stress 99th percentile rounded up; square-root colour allocation improves low stresses; over-range colours marked",
+  "normal_display_rule": "symmetric full accepted receiver-sample range, rounded up; no clipping",
+  "tangent_display_rule": "zero to full accepted receiver-sample range, rounded up; no clipping",
+  "missing_ect": "Zero only in pressure displays; unavailable numerical values remain unavailable.",
+  "coordinates": "global XYZ in mm; normal views rotate the camera only",
+  "global_xy_limits_mm": {
+    "proximal": [
+      [
+        10.127593069395376,
+        45.32331666951157
+      ],
+      [
+        -25.613828169369423,
+        12.222590674442237
+      ]
+    ],
+    "distal": [
+      [
+        -9.897016202092972,
+        25.433441798052332
+      ],
+      [
+        -30.488097778209394,
+        4.010111704948261
+      ]
+    ]
+  },
+  "isometric_direction": [
+    1,
+    1,
+    1
+  ],
+  "view_up": [
+    0,
+    0,
+    1
+  ],
+  "projection": "Parallel projection with the common isometric orientation."
+}

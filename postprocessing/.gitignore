@@ -1,0 +1,87 @@
+# Local environments and Python caches
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Native solver files, exported meshes and numerical outputs
+*.rst
+*.rth
+*.dat
+*.cnd
+*.mntr
+*.err
+*.out
+*.db
+*.rdb
+*.full
+*.emat
+*.esav
+*.ldhi
+*.mode
+*.r[0-9][0-9][0-9]
+*.vtu
+*.vtp
+*.vtk
+*.vtm
+*.vti
+*.vtr
+*.vts
+*.msh
+*.cdb
+*.npy
+*.npz
+*.csv
+*.log
+*.lock
+# Images, presentations, documents and data archives
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.bmp
+*.gif
+*.svg
+*.pdf
+*.pptx
+*.docx
+*.zip
+*.7z
+# Runtime state and regenerated figures
+**/output/
+**/run_state/
+**/run_history/
+**/geometry_review/
+**/geometry_review_v11/
+**/studies/convergence/
+**/studies/interface_micromotion/
+**/studies/load_sharing/
+/final_manuscript_figures/
+/comparisons/
+/figure_sources/
+/friction-coefficient sensitivity study/results/
+/friction-coefficient sensitivity study/figures for supplementary materials/
+/friction-coefficient sensitivity study/interface_micromotion/
+/friction-coefficient sensitivity study/load_sharing/
+# Only source configuration and regression fingerprints are versioned
+*.json
+!/dovetail nail analysis/analysis_config.json
+!/dovetail plate analysis/analysis_config.json
+!/dovetail plate analysis/config/shared_plate_holes_v13.json
+!/figure_style.json
+!/friction-coefficient sensitivity study/sensitivity_config.json
+!/transverse nail analysis/analysis_config.json
+!/transverse plate analysis/analysis_config.json
+!/transverse plate analysis/config/holes_fitted.json
+!/transverse plate analysis/config/reference_screw_regions.json
+!/transverse plate analysis/config/v6_unchanged_hashes.json
+!/transverse plate analysis/config/v8_frozen_hashes.json
+!/transverse plate analysis/config/v9_unchanged_hashes.json
+
+# Word handover guide
+!/Postprocessing_Code_Handover.docx

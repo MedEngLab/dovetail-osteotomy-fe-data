@@ -1,0 +1,145 @@
+{
+  "reference_mesh": "SYS-8",
+  "fit_method": "Robust nearest-two-coaxial-radii surface fit; real plate-side CONTA174 nodes",
+  "default_diameter_mm": 5.5,
+  "default_height_mm": 8.0,
+  "default_axis": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "holes": [
+    {
+      "id": 1,
+      "center_mm": [
+        50.85002503458403,
+        -2.1011140044673446,
+        320.87254804782833
+      ],
+      "axis": [
+        -0.9879185714228328,
+        -0.001209536699981627,
+        0.1549691364718818
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 2,
+      "center_mm": [
+        48.730528438390834,
+        -3.216802407785641,
+        305.0474689627949
+      ],
+      "axis": [
+        0.9875518287688986,
+        -0.001530063245185215,
+        -0.15728650419431986
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 3,
+      "center_mm": [
+        46.58901054750708,
+        -4.336582724730431,
+        289.2246542796656
+      ],
+      "axis": [
+        -0.9878228336751277,
+        0.00111957206622098,
+        0.15557890547381312
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 4,
+      "center_mm": [
+        43.91252910408835,
+        -5.7332669825127365,
+        269.4511595821818
+      ],
+      "axis": [
+        0.9878090854121863,
+        0.0005141975992791466,
+        -0.15566934951354178
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 5,
+      "center_mm": [
+        27.245907279999997,
+        -11.312415223702034,
+        191.29130879078096
+      ],
+      "axis": [
+        0.9876456647532856,
+        -0.0006609085330465977,
+        -0.15670227852188828
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 6,
+      "center_mm": [
+        23.179254715,
+        -12.70619267390085,
+        171.73377057944467
+      ],
+      "axis": [
+        0.9879073781489828,
+        -0.00026352353927109186,
+        -0.15504497010270066
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 7,
+      "center_mm": [
+        20.160483967598996,
+        -13.820521725427357,
+        156.0540014615183
+      ],
+      "axis": [
+        -0.987150478215773,
+        -0.0035188448323522923,
+        0.15975465905386482
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    },
+    {
+      "id": 8,
+      "center_mm": [
+        16.94519539565669,
+        -14.93375882945102,
+        140.40048747789749
+      ],
+      "axis": [
+        -0.9875982476119994,
+        -0.0026707416408060835,
+        0.15697951602930899
+      ],
+      "fit_status": "candidate_pass_review_visual",
+      "diameter_mm": 5.5,
+      "height_mm": 8.0
+    }
+  ],
+  "review_approved": true,
+  "approval_mode_v12": "AUTOMATIC_CONTINUATION_NOT_HUMAN_APPROVAL",
+  "reference_source": "load_cases/torsion/studies/A/file.rst",
+  "notes": "Fixed plate ROI centres and axes for the matching study geometry; check overlays before interpretation."
+}

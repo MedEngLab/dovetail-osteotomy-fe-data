@@ -1,0 +1,12 @@
+The geometry files in geometry/ and the data in mesh_convergence/ are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Andreas Møller Kristensen, Christian Lind Nielsen, Sasa Cukovic, Thomas Baad-Hansen, Karupppasamy Subburaj
+
+You are free to share and adapt the material for any purpose, provided that you
+give appropriate credit, provide a link to the license and indicate if changes
+were made. Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The femur geometry is derived from the TCGA-SARC collection of The Cancer Imaging
+Archive (TCIA). Its use is also subject to the TCIA data usage policy:
+https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/
